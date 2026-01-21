@@ -1,1 +1,1 @@
-# Guest-Opinions-and-the-Influence-of-Online-Reviews
+https://<felhasználóneved>.github.io/hotel-survey/
